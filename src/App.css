@@ -1,0 +1,171 @@
+.App {
+  min-height: 100vh;
+  padding: 24px;
+  background: #f4f7fb;
+  color: #111827;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.app-shell {
+  width: min(980px, 100%);
+  background: #ffffff;
+  border-radius: 24px;
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.1);
+  padding: 32px;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(2rem, 2.4vw, 2.75rem);
+  line-height: 1.05;
+  color: #111827;
+}
+
+.hero p {
+  margin: 16px auto 0;
+  max-width: 760px;
+  color: #475569;
+  line-height: 1.75;
+  font-size: 1rem;
+}
+
+.upload-form {
+  display: grid;
+  gap: 18px;
+}
+
+.field-label {
+  display: grid;
+  gap: 10px;
+  font-weight: 700;
+  color: #111827;
+  font-size: 0.95rem;
+}
+
+.field-label input[type='file'],
+.field-label textarea {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  border-radius: 14px;
+  background: #f8fafc;
+  color: #111827;
+  font-size: 1rem;
+}
+
+.field-label input[type='file'] {
+  padding: 10px 12px;
+}
+
+.field-label textarea {
+  min-height: 180px;
+  resize: vertical;
+  padding: 16px 18px;
+  line-height: 1.75;
+}
+
+.primary-button {
+  width: 100%;
+  border: none;
+  border-radius: 14px;
+  padding: 16px 20px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #ffffff;
+  background: #2563eb;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.primary-button:hover:not(:disabled) {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.primary-button:disabled {
+  opacity: 0.75;
+  cursor: not-allowed;
+}
+
+.file-meta {
+  color: #475569;
+  font-size: 0.95rem;
+}
+
+.file-meta-empty {
+  color: #9ca3af;
+}
+
+.error-message {
+  color: #b91c1c;
+  font-weight: 700;
+}
+
+.result-panel {
+  margin-top: 32px;
+  padding: 24px;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  background: #f8fafc;
+}
+
+.result-panel h2 {
+  margin: 0 0 16px;
+  color: #111827;
+}
+
+.loading,
+.empty-state {
+  color: #475569;
+  line-height: 1.7;
+}
+
+.result-markdown {
+  width: 100%;
+  background: #111827;
+  color: #f8fafc;
+  border-radius: 18px;
+  padding: 20px;
+  font-size: 0.96rem;
+  line-height: 1.8;
+  overflow: auto;
+  max-height: 620px;
+}
+
+.result-markdown p {
+  margin: 0 0 1rem;
+}
+
+.result-markdown ul,
+.result-markdown ol {
+  padding-left: 1.2rem;
+  margin: 0 0 1rem;
+}
+
+.result-markdown li {
+  margin-bottom: 0.5rem;
+}
+
+.result-markdown strong,
+.result-markdown b {
+  color: #f8fafc;
+}
+
+@media (max-width: 720px) {
+  .app-shell {
+    padding: 20px;
+  }
+
+  .hero p,
+  .field-label,
+  .result-panel {
+    font-size: 0.95rem;
+  }
+}
